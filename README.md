@@ -1,6 +1,6 @@
 # PDF Research Assistant
 
-A simple tool that lets you upload PDF documents and ask questions about them. The AI reads your documents and gives you answers based on what's actually in the files.
+A simple tool that lets you upload PDF documents and ask questions about them. The AI reads your documents and gives you answers based on what's actually in the files. 
 
 ## How It Works
 
